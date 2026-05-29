@@ -56,7 +56,7 @@
   Robot Perception
   3D Vision
   Automation
-
+  ```
   ———
 
   ## Tech Stack
